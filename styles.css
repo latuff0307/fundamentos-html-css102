@@ -1,0 +1,22 @@
+/* selector por etiqueta */
+h1 {
+color: blue;
+}
+    
+
+header p {
+    color: green;
+}
+
+/* selector por clase */
+.titulo2 {
+    color: red;
+}
+
+/* selector por id */
+
+#footer {
+    text-align: center;
+    font-size: 14px;
+    color: gray;
+}
